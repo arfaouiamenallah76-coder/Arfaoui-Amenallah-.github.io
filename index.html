@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amenallah Arfaoui | Junior software engineer</title>
+  <meta name="description" content="Portfolio of Amenallah Arfaoui, a Business Computing student at ESSECT in Tunis and junior software engineer. Backend and full-stack projects: TransitIQ and an LLM chatbot.">
+  <meta name="theme-color" content="#0d1b26">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Amenallah Arfaoui | Junior software engineer">
+  <meta property="og:description" content="Backend and full-stack projects by a software engineering student in Tunis. Open to junior roles in Tunisia, remote, or abroad.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/photo.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b26'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23f4b942' stroke-width='6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Desktop: the page is a transit line, each section is a stop. -->
+  <aside class="rail" aria-label="Page sections">
+    <a class="brand" href="#top" aria-label="Amenallah Arfaoui, back to top">AA</a>
+    <nav>
+      <ul class="stops">
+        <li><a href="#top">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#learning">Learning</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Mobile: compact top bar with the same links. -->
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Amenallah Arfaoui, back to top">AA</a>
+    <nav aria-label="Page sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#learning">Learning</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="name">
+      <img class="portrait" src="assets/photo.jpg" width="144" height="144" alt="Portrait of Amenallah Arfaoui, smiling, wearing a dark jacket and a grey scarf">
+      <div class="hero-text">
+        <h1 id="name">Amenallah Arfaoui</h1>
+        <p class="role">Junior software engineer</p>
+        <p class="pitch">I build backends and full-stack web apps, and I like turning a messy problem into code that works. I study Business Computing at ESSECT in Tunis.</p>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Open to junior roles in Tunisia, remote, or abroad</p>
+        <p class="actions">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <p>I am a second-year Business Computing student (E-commerce track) at ESSECT, Tunis. I enjoy solving problems with code and I build things end to end, from the database and the API to the interface people actually use.</p>
+      <p>I keep learning through structured courses, and I like working with people: clear communication, reliability, and helping teammates move forward matter to me. I am looking for a junior software engineering role where I can take on bigger challenges.</p>
+      <dl class="facts">
+        <div><dt>Studying</dt><dd>Business Computing, ESSECT (Tunis)</dd></div>
+        <div><dt>Languages</dt><dd>Arabic, French, English, German</dd></div>
+        <div><dt>Looking for</dt><dd>Junior software engineering roles</dd></div>
+      </dl>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+
+      <article class="project">
+        <h3>TransitIQ</h3>
+        <p class="tagline">Real-time public transport tracking and arrival estimates for Tunisia.</p>
+        <p>Riders see vehicles moving on a live map, get an estimated arrival time for each station, plan a journey, and report problems on the network. Vehicle data is simulated for now, and the API and the interface both say so.</p>
+        <ul class="points">
+          <li>Python backend with FastAPI and SQLAlchemy: REST endpoints plus a WebSocket feed for live positions.</li>
+          <li>ETA model built from remaining distance, observed speed, stop dwell time, traffic, and disruptions, with a confidence value.</li>
+          <li>Accounts with JWT and bcrypt, per-IP rate limits, and community reports deduplicated with hashed fingerprints, so coordinates are never stored.</li>
+          <li>React interface in English, French, and Arabic, with dark and light themes. PostgreSQL runs through Docker Compose.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies">
+          <li>Python</li><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>WebSocket</li><li>Docker</li>
+        </ul>
+        <p class="links"><a class="btn" href="https://github.com/arfaouiamenallah76-coder/TransitIQ" target="_blank" rel="noopener">View code on GitHub<span class="sr"> (opens in a new tab)</span></a></p>
+        <div class="shots">
+          <figure>
+            <img src="assets/transitiq-live-dark.png" width="1400" height="800" loading="lazy" alt="TransitIQ live dashboard in dark mode showing vehicles on a map and upcoming arrivals">
+            <figcaption>Live dashboard</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/transitiq-planner.png" width="1400" height="800" loading="lazy" alt="TransitIQ journey planner showing a suggested route between two stations">
+            <figcaption>Journey planner</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>Personal Assistant</h3>
+        <p class="tagline">A chatbot web app powered by a large language model.</p>
+        <p>A browser chat interface talks to a small Node.js server, which forwards the conversation to an LLM API (gpt-4o-mini by default) and returns the answer. The API key stays on the server and never reaches the browser.</p>
+        <ul class="points">
+          <li>Express server that works with OpenAI-compatible APIs and Google Gemini.</li>
+          <li>Requests are validated, history is trimmed, and calls time out after 60 seconds so the interface never hangs.</li>
+          <li>Answers render as Markdown, sanitized with DOMPurify, with syntax-highlighted code blocks.</li>
+          <li>Plain HTML, CSS, and JavaScript on the front end: Enter to send, Shift+Enter for a new line, and a Clear button.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies">
+          <li>Node.js</li><li>Express</li><li>JavaScript</li><li>LLM API</li><li>HTML</li><li>CSS</li>
+        </ul>
+        <p class="links"><a class="btn" href="https://github.com/arfaouiamenallah76-coder/Personal-assistant" target="_blank" rel="noopener">View code on GitHub<span class="sr"> (opens in a new tab)</span></a></p>
+      </article>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      <div class="skill-groups">
+        <div>
+          <h3>Languages</h3>
+          <ul class="tags"><li>Python</li><li>Java</li><li>C</li><li>C++</li><li>C#</li><li>JavaScript</li></ul>
+        </div>
+        <div>
+          <h3>Backend</h3>
+          <ul class="tags"><li>FastAPI</li><li>Node.js</li><li>Express</li><li>PHP</li><li>SQL</li><li>PostgreSQL</li><li>REST APIs</li><li>JWT authentication</li><li>Docker</li></ul>
+        </div>
+        <div>
+          <h3>Front end</h3>
+          <ul class="tags"><li>React</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning" aria-labelledby="learning-h">
+      <h2 id="learning-h">Learning</h2>
+      <p>Structured courses I have followed to build my foundations:</p>
+      <ul class="courses">
+        <li><strong>JavaScript Algorithms and Data Structures</strong><span>freeCodeCamp</span></li>
+        <li><strong>Full Stack Open</strong><span>University of Helsinki</span></li>
+        <li><strong>Foundational C#</strong><span>Microsoft</span></li>
+        <li><strong>CS50's Introduction to Artificial Intelligence with Python</strong><span>Harvard</span></li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>I am open to junior software engineering opportunities. The fastest way to reach me is by email.</p>
+      <p class="actions">
+        <a class="btn primary" href="mailto:arfaouiamenallah76@gmail.com">arfaouiamenallah76@gmail.com</a>
+        <button class="btn" type="button" id="copy-email">Copy email address</button>
+      </p>
+      <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+      <p><a class="plain" href="https://github.com/arfaouiamenallah76-coder" target="_blank" rel="noopener">GitHub profile: arfaouiamenallah76-coder<span class="sr"> (opens in a new tab)</span></a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Amenallah Arfaoui. Tunis, Tunisia.</p>
+    <p><a class="plain" href="#top">Back to top</a></p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
